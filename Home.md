@@ -13,8 +13,6 @@ AWS CLI
 aws --endpoint http://0.0.0.0:8989 dynamodb create-table --key-schema "AttributeName=id,KeyType=HASH" --attribute-definitions "AttributeName=id,AttributeType=S" --provisioned-throughput "ReadCapacityUnits=5,WriteCapacityUnits=5" --table-name flask_sessions
 ```
 
-```
-
 Install the module w/pip
 
 ```pip install flask-dynamodb-session```
